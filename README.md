@@ -22,7 +22,7 @@ Dataset: [Credit Card Fraud Detection (Kaggle)](https://www.kaggle.com/code/gpre
 
 ## How to Run
 ```bash
-git clone https://github.com/youssef/ml-fraud.git
+git clone https://github.com/Youssef1238/fraud-detection-ml.git
 cd ml-fraud
 pip install -r requirements.txt
 jupyter notebook
